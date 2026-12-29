@@ -1,0 +1,321 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    
+    background-color: lightblue;
+
+}
+
+header {
+    background-color: #172554;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    color: #38bdf8;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+#home {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    padding: 120px 20px;
+}
+
+#home h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+#home h2 {
+    color: #7dd3fc;
+    margin-bottom: 15px;
+}
+
+#home p {
+    margin-bottom: 25px;
+}
+
+#home a {
+    background-color: white;
+    color: #172554;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+section h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #172554;
+}
+
+section p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+#skills {
+    background-color: #e0e7ff;
+}
+
+#projects {
+    background-color: white;
+}
+
+#contact {
+    background-color: #172554;
+    color: white;
+}
+
+#contact h2 {
+    color: white;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    #home h1 {
+        font-size: 32px;
+    }
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.skill-card {
+    background-color: white;
+    width: 200px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-10px);
+    background-color: #172554;
+    color: white;
+}
+
+.skill-card h3 {
+    margin-bottom: 12px;
+    color: #2563eb;
+}
+
+.skill-card:hover h3 {
+    color: #38bdf8;
+}
+
+.projects-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.project-card {
+    background: #f5f7fb;
+    width: 280px;
+    padding: 30px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    background: #172554;
+    color: white;
+}
+
+.project-card h3 {
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+.project-card:hover h3 {
+    color: #38bdf8;
+}
+
+.project-card p {
+    margin-bottom: 15px;
+}
+
+.project-card span {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#about {
+    background-color: #e0f2fe;
+}
+
+.about-container {
+    max-width: 800px;
+    margin: 30px auto 0;
+    background: white;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.about-text h3 {
+    color: #2563eb;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+#home {
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.home-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.home-image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+}
+.resume-btn {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+.resume-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Contact Section */
+#contact {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f4f7fc;
+}
+
+#contact h2 {
+    font-size: 32px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+#contact p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+#contact a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+#contact a:hover {
+    background-color: #0056b3;
+    transform: translateY(-3px);
+}
+
+/* Mobile Responsive Design */
+@media screen and (max-width: 768px) {
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .contact-btn {
+        margin: 6px;
+    }
+}
