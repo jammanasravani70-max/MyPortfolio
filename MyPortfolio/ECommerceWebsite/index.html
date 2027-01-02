@@ -1,0 +1,196 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy | Online Shopping</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">ShopEasy</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#categories">Categories</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+       <a href="#cart" class="cart">
+    🛒 Cart (<span id="cart-count">0</span>)
+</a>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Discover Your Style</h1>
+            <p>Find the best products at amazing prices.</p>
+            <a href="#products" class="btn">Explore Products</a>
+        </div>
+    </section>
+<!-- Categories Section -->
+<section id="categories">
+    <h2>Our Categories</h2>
+
+    <div class="category-container">
+
+        <button class="category-card" data-category="all">
+            All Products
+        </button>
+
+        <button class="category-card" data-category="fashion">
+            Fashion
+        </button>
+
+        <button class="category-card" data-category="electronics">
+            Electronics
+        </button>
+
+        <button class="category-card" data-category="accessories">
+            Accessories
+        </button>
+
+    </div>
+</section>
+
+<!-- Products Section -->
+<section id="products">
+
+    <h2>Our Products</h2>
+
+    <p class="section-description">
+        Explore our latest collection.
+    </p>
+
+    <!-- Product Search -->
+    <div class="search-box">
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search products..."
+        >
+        <button id="searchBtn">Search</button>
+    </div>
+
+    <!-- Sort Products -->
+    <div class="sort-box">
+        <label for="sortProducts">Sort by Price:</label>
+
+        <select id="sortProducts">
+            <option value="default">Default</option>
+            <option value="low-high">Low to High</option>
+            <option value="high-low">High to Low</option>
+        </select>
+    </div>
+
+    <!-- Product Cards -->
+    <div class="product-container">
+
+        <!-- Product 1 -->
+        <div class="product-card" data-category="fashion">
+            <img
+                src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500"
+                alt="Red Shoes"
+            >
+
+            <h3>Sports Shoes</h3>
+            <p>Comfortable and stylish shoes.</p>
+            <h4>₹1,499</h4>
+
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="accessories">
+            <img
+                src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500"
+                alt="Handbag"
+            >
+
+            <h3>Women's Handbag</h3>
+            <p>Elegant handbag for daily use.</p>
+            <h4>₹999</h4>
+
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="electronics">
+            <img
+                src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
+                alt="Watch"
+            >
+
+            <h3>Smart Watch</h3>
+            <p>Modern watch with stylish design.</p>
+            <h4>₹2,499</h4>
+
+            <button>Add to Cart</button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-category="electronics">
+            <img
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
+                alt="Headphones"
+            >
+
+            <h3>Headphones</h3>
+            <p>Enjoy music with clear sound.</p>
+            <h4>₹1,299</h4>
+
+            <button>Add to Cart</button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Shopping Cart Section -->
+<section id="cart">
+    <h2>Your Shopping Cart 🛒</h2>
+
+    <div class="cart-container">
+
+        <p id="empty-cart">Your cart is empty.</p>
+
+        <div id="cart-items"></div>
+
+        <h3>
+            Total Amount:
+            <span id="cart-total">₹0</span>
+        </h3>
+<button id="checkout-btn">Proceed to Checkout</button>
+    </div>
+</section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>About ShopEasy</h2>
+        <p>
+            ShopEasy is an online shopping website where customers
+            can explore quality products at affordable prices.
+            We aim to make shopping simple and enjoyable.
+        </p>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: shopeasy@example.com</p>
+        <p>Phone: 9876543210</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2027 ShopEasy. All Rights Reserved.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
+
